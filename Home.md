@@ -36,5 +36,7 @@ Quick Note about Teleport: You can't be taking any damage including from hunger 
 
 /home [NAME] pay | Cooldown can be bypassed by paying a set fee with RP
 
+### BALLOON MOD:
 
+Balloons can now be controlled. Stand in them and hold left shift, wherever you look while holding shift the balloon will fly. Speed is also much improved. Be aware of this when building a base, Balloon raids are real! 
 
