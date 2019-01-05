@@ -27,10 +27,13 @@ PNWRust wipes every other Thursday starting off the first Thursday of each month
 Quick Note about Teleport: You can't be taking any damage including from hunger or thirst. 
 
 /tpr [NAME] | Teleport request to a player. 
+
 /tpr [NAME] pay | Cooldown can be bypassed by paying a set fee with RP
 
 /sethome [NAME] | Sets your home. Must be on a foundation block, or any floor above a foundation block. 
+
 /home [NAME] | Teleport to the named home. 
+
 /home [NAME] pay | Cooldown can be bypassed by paying a set fee with RP
 
 
