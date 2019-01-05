@@ -8,7 +8,9 @@ PNWRust features a wide range of mods that focus on improving ease of play, cutt
 
 The server is a mixed gather rate 1x at the lowest for items like meat/food and 3x for ore. 
 
-The following codes can be used, and are explained:
+PNWRust wipes every other Thursday starting off the first Thursday of each month. BPs wipe every Thursday. 
+
+### The following codes can be used, and are explained:
 
 /codelock | Using this will show you're code lock settings as well as list the possible commands for it. CodeLock is a mod that allows code locks to be automatically placed on your door, and locked to the pin of your choice. You can also use the code it supplies (/codelock dc) to enable a free door closer when you place the door down. 
 
