@@ -28,7 +28,7 @@ _**SKINBOX SLOW/METERED INTERNET OR LIMITED HDD SPACE WARNING:**_ Skinbox loads 
 
 **Quick Note about Teleport:** You can't be taking any damage including from hunger or thirst. 
 
-**__**/tpr**_ [NAME]_** | Teleport request to a player. 
+_**/tpr [NAME] pay**_ | Teleport request to a player. 
 
 _**/tpr [NAME] pay**_ | Cooldown can be bypassed by paying a set fee with RP
 
